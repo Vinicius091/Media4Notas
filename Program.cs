@@ -1,4 +1,4 @@
-﻿double nota1, nota2, nota3, nota4, media;
+﻿double n1, n2, n3, n4, media;
 string resultado;
 
 Console.WriteLine("--- Média ---");
